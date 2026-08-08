@@ -1,6 +1,9 @@
 @charset "UTF-8";
 body {
     background-image: url("images/IMG_2460.jpeg");
+    background-repeat: no-repeat;
+    background size: contain;
+    height: 100vh;
 }
 h1 {
     color: #0bd;
